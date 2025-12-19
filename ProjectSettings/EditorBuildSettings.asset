@@ -26,6 +26,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/MapBoss.unity
     guid: 8556d2d04a1cb794791b7b3990cf87b3
+  - enabled: 1
+    path: Assets/Scenes/EndingScene.unity
+    guid: 4d81ffd068b67f1479fdb576466d0165
+  - enabled: 1
+    path: Assets/Scenes/VoidRoom.unity
+    guid: 965eb0a17ecdb55408c5f280009777fa
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
